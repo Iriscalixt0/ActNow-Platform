@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard ONG - ActNow</title>
+    <link rel="stylesheet" href="../styles/dashboard.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+  </head>
+  <body>
+    <div class="dashboard-container">
+      <aside class="sidebar">
+        <div class="logo">
+          <h1>Act<span class="logo-highlight">Now</span></h1>
+        </div>
+
+        <nav class="main-nav">
+          <ul>
+            <li>
+              <a href="#" class="nav-item active">
+                <i class="fas fa-home"></i>
+                <span>Visão Geral</span>
+              </a>
+            </li>
+            <li>
+              <a href="#" class="nav-item">
+                <i class="fas fa-hand-holding-hand"></i>
+                <span>Meus Pedidos</span>
+              </a>
+            </li>
+            <li>
+              <a href="#" class="nav-item">
+                <i class="fas fa-money-check-dollar"></i>
+                <span>Doações Recebidas</span>
+              </a>
+            </li>
+            <li>
+              <a href="#" class="nav-item">
+                <i class="fas fa-chart-line"></i>
+                <span>Relatórios</span>
+              </a>
+            </li>
+            <li>
+              <a href="#" class="nav-item">
+                <i class="fas fa-cog"></i>
+                <span>Configurações</span>
+              </a>
+            </li>
+          </ul>
+        </nav>
+
+        <div class="user-info">
+          <div class="user-avatar">
+            <i class="fas fa-hands-helping"></i>
+          </div>
+          <div class="user-details">
+            <strong>ONG Raízes do Amanhã</strong>
+            <span>raizes.amanha@email.com</span>
+          </div>
+        </div>
+
+        <a href="../pages/home.html" class="logout-button">
+          <i class="fas fa-sign-out-alt"></i>
+          Sair
+        </a>
+      </aside>
+
+      <main class="main-content">
+        <header class="dashboard-header">
+          <div class="header-content">
+            <h1>Olá, ONG Raízes do Amanhã!</h1>
+            <p class="welcome-message">
+              Aqui está o resumo dos seus pedidos e impacto neste mês.
+            </p>
+          </div>
+          <button class="primary-button create-request-button">
+            <i class="fas fa-plus-circle"></i>
+            Criar Novo Pedido
+          </button>
+        </header>
+
+        <section class="overview-cards">
+          <div class="cards-grid">
+            <article class="card active-requests-card">
+              <div class="card-icon">
+                <i class="fas fa-bullhorn"></i>
+              </div>
+              <div class="card-content">
+                <h3>Pedidos Ativos</h3>
+                <p>Total de campanhas esperando ajuda</p>
+                <div class="value">
+                  <i class="fas fa-list"></i>
+                  05
+                </div>
+                <span class="status">Em andamento</span>
+              </div>
+            </article>
+
+            <article class="card donations-card">
+              <div class="card-icon">
+                <i class="fas fa-money-bill-wave"></i>
+              </div>
+              <div class="card-content">
+                <h3>Arrecadado (Mês)</h3>
+                <p>Total em R$ recebidos este mês</p>
+                <div class="value">
+                  <i class="fas fa-coins"></i>
+                  R$ 4.500,00
+                </div>
+                <span class="date">Última atualização: Hoje</span>
+              </div>
+            </article>
+
+            <article class="card goals-card">
+              <div class="card-icon">
+                <i class="fas fa-check-circle"></i>
+              </div>
+              <div class="card-content">
+                <h3>Metas Concluídas</h3>
+                <p>Número de pedidos atendidos</p>
+                <div class="value">
+                  <i class="fas fa-trophy"></i>
+                  12
+                </div>
+                <span class="date">Desde o início</span>
+              </div>
+            </article>
+
+            <article class="card donors-card">
+              <div class="card-icon">
+                <i class="fas fa-users"></i>
+              </div>
+              <div class="card-content">
+                <h3>Doadores Ativos</h3>
+                <p>Pessoas ajudando suas causas</p>
+                <div class="value">
+                  <i class="fas fa-heart"></i>
+                  48
+                </div>
+                <span class="status">Este mês</span>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="recent-activity">
+          <div class="section-header">
+            <h2>Pedidos em Destaque</h2>
+            <button class="view-all-button">
+              Ver Todos
+              <i class="fas fa-arrow-right"></i>
+            </button>
+          </div>
+
+          <div class="table-container">
+            <table class="requests-table">
+              <thead>
+                <tr>
+                  <th>Item/Meta</th>
+                  <th>Quantidade Solicitada</th>
+                  <th>Arrecadado</th>
+                  <th>Status</th>
+                  <th>Data de Criação</th>
+                  <th>Ações</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>
+                    <div class="request-info">
+                      <i class="fas fa-hands-helping icon-hygiene"></i>
+                      <div>
+                        <strong>Kits de Higiene</strong>
+                        <span>Campanha de Inverno</span>
+                      </div>
+                    </div>
+                  </td>
+                  <td>150 unidades</td>
+                  <td>
+                    <div class="progress-container">
+                      <div class="progress-bar">
+                        <div class="progress-fill" style="width: 75%"></div>
+                      </div>
+                      <span>75% (112/150)</span>
+                    </div>
+                  </td>
+                  <td>
+                    <span class="status-badge in-progress">Em Progresso</span>
+                  </td>
+                  <td>10/06/2025</td>
+                  <td>
+                    <button class="action-button edit">
+                      <i class="fas fa-edit"></i>
+                    </button>
+                    <button class="action-button view">
+                      <i class="fas fa-eye"></i>
+                    </button>
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <div class="request-info">
+                      <i class="fas fa-bed icon-blankets"></i>
+                      <div>
+                        <strong>Cobertores de Inverno</strong>
+                        <span>Campanha de Inverno</span>
+                      </div>
+                    </div>
+                  </td>
+                  <td>50 unidades</td>
+                  <td>
+                    <div class="progress-container">
+                      <div class="progress-bar">
+                        <div
+                          class="progress-fill completed"
+                          style="width: 100%"
+                        ></div>
+                      </div>
+                      <span>100% (50/50)</span>
+                    </div>
+                  </td>
+                  <td>
+                    <span class="status-badge completed">Concluído</span>
+                  </td>
+                  <td>01/05/2025</td>
+                  <td>
+                    <button class="action-button view">
+                      <i class="fas fa-eye"></i>
+                    </button>
+                    <button class="action-button archive">
+                      <i class="fas fa-archive"></i>
+                    </button>
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <div class="request-info">
+                      <i class="fas fa-graduation-cap icon-education"></i>
+                      <div>
+                        <strong>Material Escolar</strong>
+                        <span>Volta às Aulas</span>
+                      </div>
+                    </div>
+                  </td>
+                  <td>R$ 1.500,00</td>
+                  <td>
+                    <div class="progress-container">
+                      <div class="progress-bar">
+                        <div class="progress-fill" style="width: 20%"></div>
+                      </div>
+                      <span>20% (R$ 300,00)</span>
+                    </div>
+                  </td>
+                  <td>
+                    <span class="status-badge pending">Pendente</span>
+                  </td>
+                  <td>20/06/2025</td>
+                  <td>
+                    <button class="action-button edit">
+                      <i class="fas fa-edit"></i>
+                    </button>
+                    <button class="action-button promote">
+                      <i class="fas fa-share"></i>
+                    </button>
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <div class="request-info">
+                      <i class="fas fa-utensils icon-food"></i>
+                      <div>
+                        <strong>Cestas Básicas</strong>
+                        <span>Combate à Fome</span>
+                      </div>
+                    </div>
+                  </td>
+                  <td>80 unidades</td>
+                  <td>
+                    <div class="progress-container">
+                      <div class="progress-bar">
+                        <div class="progress-fill" style="width: 60%"></div>
+                      </div>
+                      <span>60% (48/80)</span>
+                    </div>
+                  </td>
+                  <td>
+                    <span class="status-badge in-progress">Em Progresso</span>
+                  </td>
+                  <td>15/06/2025</td>
+                  <td>
+                    <button class="action-button edit">
+                      <i class="fas fa-edit"></i>
+                    </button>
+                    <button class="action-button view">
+                      <i class="fas fa-eye"></i>
+                    </button>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="recent-donations">
+          <div class="section-header">
+            <h2>Doações Recentes</h2>
+            <button class="view-all-button">
+              Ver Todas
+              <i class="fas fa-arrow-right"></i>
+            </button>
+          </div>
+
+          <div class="donations-grid">
+            <article class="donation-card">
+              <div class="donor-info">
+                <div class="donor-avatar">
+                  <i class="fas fa-user-circle"></i>
+                </div>
+                <div class="donor-details">
+                  <strong>Maria Santos</strong>
+                  <span>Kits de Higiene</span>
+                </div>
+              </div>
+              <div class="donation-details">
+                <div class="donation-value">
+                  <i class="fas fa-gift"></i>
+                  15 unidades
+                </div>
+                <span class="donation-date">Hoje, 14:30</span>
+              </div>
+            </article>
+
+            <article class="donation-card">
+              <div class="donor-info">
+                <div class="donor-avatar">
+                  <i class="fas fa-user-circle"></i>
+                </div>
+                <div class="donor-details">
+                  <strong>João Silva</strong>
+                  <span>Material Escolar</span>
+                </div>
+              </div>
+              <div class="donation-details">
+                <div class="donation-value">
+                  <i class="fas fa-money-bill-wave"></i>
+                  R$ 200,00
+                </div>
+                <span class="donation-date">Ontem, 09:15</span>
+              </div>
+            </article>
+
+            <article class="donation-card">
+              <div class="donor-info">
+                <div class="donor-avatar">
+                  <i class="fas fa-user-circle"></i>
+                </div>
+                <div class="donor-details">
+                  <strong>Empresa ABC</strong>
+                  <span>Cobertores</span>
+                </div>
+              </div>
+              <div class="donation-details">
+                <div class="donation-value">
+                  <i class="fas fa-gift"></i>
+                  25 unidades
+                </div>
+                <span class="donation-date">15/10/2025</span>
+              </div>
+            </article>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="../javascript/dashboard-ong.js"></script>
+  </body>
+</html>

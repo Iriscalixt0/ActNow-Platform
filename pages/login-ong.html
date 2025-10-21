@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login ONG - ActNow</title>
+    <link rel="stylesheet" href="../styles/formularios.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <div class="content">
+      <aside class="hero-section">
+        <img
+          src="../img/banner1.jpg"
+          alt="ONGs fazendo login para gerenciar suas campanhas"
+        />
+        <div class="hero-content">
+          <h1 class="logo">Act<span class="logo-highlight">Now</span></h1>
+          <div class="hero-text">
+            <h2>Bem-vinda de Volta!</h2>
+            <p>Gerencie suas campanhas e conecte-se com doadores</p>
+          </div>
+        </div>
+      </aside>
+
+      <main class="main-content">
+        <header class="page-header">
+          <nav>
+            <a href="../pages/home.html" class="back-button">
+              <i class="fa-solid fa-angle-left"></i>
+              Voltar
+            </a>
+          </nav>
+        </header>
+
+        <section class="form-section">
+          <div class="form-header">
+            <h2 class="form-title">
+              Acesse sua <span class="highlight">Instituição</span>
+            </h2>
+            <p class="form-subtitle">
+              Faça login para gerenciar suas campanhas e recebimentos
+            </p>
+          </div>
+
+          <div class="form-scroll-container">
+            <form id="form-login-ong" class="login-form" novalidate>
+              <div class="form-group">
+                <label for="input-login-ong" class="form-label"
+                  >E-mail institucional ou CNPJ</label
+                >
+                <input
+                  type="text"
+                  id="input-login-ong"
+                  name="login-ong"
+                  placeholder="contato@ong.org ou 00.000.000/0000-00"
+                  required
+                />
+                <span class="error-message" id="login-ong-error"></span>
+              </div>
+
+              <div class="form-group password-group">
+                <label for="input-ong-password" class="form-label">Senha</label>
+                <div class="password-input-container">
+                  <input
+                    type="password"
+                    id="input-ong-password"
+                    name="ong-password"
+                    placeholder="Digite sua senha"
+                    required
+                  />
+                  <button type="button" class="toggle-password">
+                    <i class="fa-solid fa-eye"></i>
+                  </button>
+                </div>
+                <span class="error-message" id="ong-password-error"></span>
+              </div>
+
+              <div class="login-options">
+                <label class="checkbox-option">
+                  <input type="checkbox" name="remember" />
+                  <span class="checkbox-custom"></span>
+                  Lembrar-me
+                </label>
+                <a href="#" class="forgot-password">Esqueci minha senha</a>
+              </div>
+
+              <button type="submit" class="submit-button login-submit">
+                <i class="fa-solid fa-arrow-right-to-bracket"></i>
+                Entrar na Instituição
+              </button>
+
+              <div class="divider">
+                <span>ou entre com</span>
+              </div>
+
+              <div class="social-login">
+                <button type="button" class="social-button google-button">
+                  <i class="fab fa-google"></i>
+                  Google
+                </button>
+                <button type="button" class="social-button facebook-button">
+                  <i class="fab fa-facebook-f"></i>
+                  Facebook
+                </button>
+              </div>
+
+              <div class="security-notice">
+                <i class="fa-solid fa-shield-alt"></i>
+                <span>Login seguro para instituições</span>
+              </div>
+
+              <div class="register-link">
+                <p>Não tem uma ONG cadastrada?</p>
+                <a
+                  href="../pages/ong-registration.html"
+                  class="register-button register-ong-link"
+                >
+                  <i class="fa-solid fa-hands-helping"></i>
+                  Cadastrar como ONG
+                </a>
+              </div>
+            </form>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="../javascript/login-ong.js"></script>
+  </body>
+</html>

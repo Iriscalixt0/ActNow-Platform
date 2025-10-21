@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard Doador - ActNow</title>
+    <link rel="stylesheet" href="../styles/dashboard.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+  </head>
+
+  <body>
+    <div class="dashboard-container">
+      <aside class="sidebar">
+        <div class="logo">
+          <h1>Act<span class="logo-highlight">Now</span></h1>
+        </div>
+
+        <nav class="main-nav">
+          <ul>
+            <li>
+              <a href="#" class="nav-item active">
+                <i class="fas fa-home"></i>
+                <span>Início</span>
+              </a>
+            </li>
+            <li>
+              <a href="#" class="nav-item">
+                <i class="fas fa-hand-holding-heart"></i>
+                <span>Minhas Doações</span>
+              </a>
+            </li>
+            <li>
+              <a href="#" class="nav-item">
+                <i class="fas fa-users"></i>
+                <span>ONGs que Sigo</span>
+              </a>
+            </li>
+            <li>
+              <a href="#" class="nav-item">
+                <i class="fas fa-chart-line"></i>
+                <span>Meu Impacto</span>
+              </a>
+            </li>
+            <li>
+              <a href="#" class="nav-item">
+                <i class="fas fa-cog"></i>
+                <span>Configurações</span>
+              </a>
+            </li>
+          </ul>
+        </nav>
+
+        <div class="user-info">
+          <div class="user-avatar">
+            <i class="fas fa-user-circle"></i>
+          </div>
+          <div class="user-details">
+            <strong>João Silva</strong>
+            <span>joao.silva@email.com</span>
+          </div>
+        </div>
+
+        <a href="../pages/home.html" class="logout-button">
+          <i class="fas fa-sign-out-alt"></i>
+          Sair
+        </a>
+      </aside>
+
+      <main class="main-content">
+        <header class="dashboard-header">
+          <div class="header-content">
+            <h1>Olá, João!</h1>
+            <p class="welcome-message">
+              Seu painel de doações e impacto social.
+            </p>
+          </div>
+          <button class="primary-button donate-button">
+            <i class="fas fa-gift"></i>
+            Fazer Nova Doação
+          </button>
+        </header>
+
+        <section class="overview-cards">
+          <div class="cards-grid">
+            <article class="card action-card">
+              <div class="card-icon">
+                <i class="fas fa-heart"></i>
+              </div>
+              <div class="card-content">
+                <h3>Pronto para Ajudar?</h3>
+                <p>Veja as causas mais urgentes perto de você.</p>
+                <button class="card-button">
+                  Ver Campanhas
+                  <i class="fas fa-arrow-right"></i>
+                </button>
+              </div>
+            </article>
+
+            <article class="card impact-card">
+              <div class="card-icon">
+                <i class="fas fa-chart-line"></i>
+              </div>
+              <div class="card-content">
+                <h3>Seu Impacto</h3>
+                <p>Total doado até agora:</p>
+                <div class="value">
+                  <i class="fas fa-coins"></i>
+                  R$ 1.500,00
+                </div>
+                <span class="date">Última atualização: Hoje</span>
+              </div>
+            </article>
+
+            <article class="card history-card">
+              <div class="card-icon">
+                <i class="fas fa-history"></i>
+              </div>
+              <div class="card-content">
+                <h3>Última Doação</h3>
+                <p>ONG Esperança Viva</p>
+                <div class="value">
+                  <i class="fas fa-hand-holding-usd"></i>
+                  R$ 50,00
+                </div>
+                <span class="date">Há 5 dias</span>
+              </div>
+            </article>
+
+            <article class="card following-card">
+              <div class="card-icon">
+                <i class="fas fa-users"></i>
+              </div>
+              <div class="card-content">
+                <h3>ONGs Seguidas</h3>
+                <p>Você acompanha</p>
+                <div class="value">
+                  <i class="fas fa-eye"></i>
+                  3 ONGs
+                </div>
+                <button class="card-button">
+                  Ver Todas
+                  <i class="fas fa-arrow-right"></i>
+                </button>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="recent-activity">
+          <div class="section-header">
+            <h2>Histórico de Doações</h2>
+            <button class="view-all-button">
+              Ver Todas
+              <i class="fas fa-arrow-right"></i>
+            </button>
+          </div>
+
+          <div class="table-container">
+            <table class="donations-table">
+              <thead>
+                <tr>
+                  <th>ONG</th>
+                  <th>Campanha</th>
+                  <th>Valor</th>
+                  <th>Status</th>
+                  <th>Data</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>
+                    <div class="ong-info">
+                      <i class="fas fa-hand-holding-hand icon-raizes"></i>
+                      <span>Raízes do Amanhã</span>
+                    </div>
+                  </td>
+                  <td>Material Escolar</td>
+                  <td>R$ 200,00</td>
+                  <td>
+                    <span class="status-badge completed">Concluído</span>
+                  </td>
+                  <td>10/09/2025</td>
+                </tr>
+                <tr>
+                  <td>
+                    <div class="ong-info">
+                      <i class="fas fa-leaf icon-natureza"></i>
+                      <span>Natureza Viva</span>
+                    </div>
+                  </td>
+                  <td>Mudas de Árvore</td>
+                  <td>R$ 50,00</td>
+                  <td>
+                    <span class="status-badge completed">Concluído</span>
+                  </td>
+                  <td>25/08/2025</td>
+                </tr>
+                <tr>
+                  <td>
+                    <div class="ong-info">
+                      <i class="fas fa-home icon-abrigo"></i>
+                      <span>Abrigo Esperança</span>
+                    </div>
+                  </td>
+                  <td>Cobertores de Inverno</td>
+                  <td>R$ 200,00</td>
+                  <td>
+                    <span class="status-badge processing"
+                      >Em Processamento</span
+                    >
+                  </td>
+                  <td>05/10/2025</td>
+                </tr>
+                <tr>
+                  <td>
+                    <div class="ong-info">
+                      <i class="fas fa-paw icon-animais"></i>
+                      <span>Proteção Animal</span>
+                    </div>
+                  </td>
+                  <td>Castração</td>
+                  <td>R$ 75,00</td>
+                  <td>
+                    <span class="status-badge completed">Concluído</span>
+                  </td>
+                  <td>15/07/2025</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="suggested-causes">
+          <div class="section-header">
+            <h2>Causas Sugeridas para Você</h2>
+            <button class="view-all-button">
+              Ver Mais
+              <i class="fas fa-arrow-right"></i>
+            </button>
+          </div>
+
+          <div class="causes-grid">
+            <article class="cause-card">
+              <div class="cause-image">
+                <i class="fas fa-book-open"></i>
+              </div>
+              <div class="cause-content">
+                <h3>Educação Infantil</h3>
+                <p>Ajude crianças com material escolar e uniformes</p>
+                <div class="cause-progress">
+                  <div class="progress-bar">
+                    <div class="progress-fill" style="width: 65%"></div>
+                  </div>
+                  <span>65% alcançado</span>
+                </div>
+                <button class="cause-button">
+                  Apoiar Causa
+                  <i class="fas fa-heart"></i>
+                </button>
+              </div>
+            </article>
+
+            <article class="cause-card">
+              <div class="cause-image">
+                <i class="fas fa-seedling"></i>
+              </div>
+              <div class="cause-content">
+                <h3>Reflorestamento</h3>
+                <p>Plante árvores e recupere áreas degradadas</p>
+                <div class="cause-progress">
+                  <div class="progress-bar">
+                    <div class="progress-fill" style="width: 40%"></div>
+                  </div>
+                  <span>40% alcançado</span>
+                </div>
+                <button class="cause-button">
+                  Apoiar Causa
+                  <i class="fas fa-heart"></i>
+                </button>
+              </div>
+            </article>
+
+            <article class="cause-card">
+              <div class="cause-image">
+                <i class="fas fa-utensils"></i>
+              </div>
+              <div class="cause-content">
+                <h3>Combate à Fome</h3>
+                <p>Distribua cestas básicas para famílias necessitadas</p>
+                <div class="cause-progress">
+                  <div class="progress-bar">
+                    <div class="progress-fill" style="width: 80%"></div>
+                  </div>
+                  <span>80% alcançado</span>
+                </div>
+                <button class="cause-button">
+                  Apoiar Causa
+                  <i class="fas fa-heart"></i>
+                </button>
+              </div>
+            </article>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="../javascript/dashboard-doador.js"></script>
+  </body>
+</html>

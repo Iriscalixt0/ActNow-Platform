@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login Doador - ActNow</title>
+    <meta
+      name="description"
+      content="Faça login na sua conta de doador ActNow para continuar suas doações e apoiar causas sociais."
+    />
+
+    <link rel="stylesheet" href="../styles/formularios.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <div class="content" role="main">
+      <aside class="hero-section" aria-label="Seção hero">
+        <img
+          src="../img/banner2.jpg"
+          alt="Pessoas fazendo login para acessar a plataforma de doações"
+        />
+        <div class="hero-content">
+          <h1 class="logo">Act<span class="logo-highlight">Now</span></h1>
+          <div class="hero-text">
+            <h2>Bem-vindo de Volta!</h2>
+            <p>Continue sua jornada de transformação e impacto social</p>
+          </div>
+        </div>
+      </aside>
+
+      <main class="main-content">
+        <header class="page-header">
+          <nav aria-label="Navegação principal">
+            <a
+              href="../pages/home.html"
+              class="back-button"
+              aria-label="Voltar para página inicial"
+            >
+              <i class="fa-solid fa-angle-left" aria-hidden="true"></i>
+              Voltar
+            </a>
+          </nav>
+        </header>
+
+        <section class="form-section" aria-labelledby="login-title">
+          <div class="form-header">
+            <h2 id="login-title" class="form-title">
+              Acesse sua <span class="highlight">conta</span>
+            </h2>
+            <p class="form-subtitle">
+              Faça login para continuar suas doações e acompanhar causas
+            </p>
+          </div>
+
+          <div class="form-scroll-container">
+            <form id="form-login-doador" class="login-form" novalidate>
+              <div class="form-group">
+                <label for="input-login" class="form-label">
+                  E-mail ou CPF
+                </label>
+                <input
+                  type="text"
+                  id="input-login"
+                  name="login"
+                  placeholder="seu@email.com ou 000.000.000-00"
+                  required
+                  aria-required="true"
+                />
+                <span class="error-message" id="login-error"></span>
+              </div>
+
+              <div class="form-group password-group">
+                <label for="input-password" class="form-label"> Senha </label>
+                <div class="password-input-container">
+                  <input
+                    type="password"
+                    id="input-password"
+                    name="password"
+                    placeholder="Digite sua senha"
+                    required
+                    aria-required="true"
+                  />
+                  <button
+                    type="button"
+                    class="toggle-password"
+                    aria-label="Mostrar senha"
+                  >
+                    <i class="fa-solid fa-eye" aria-hidden="true"></i>
+                  </button>
+                </div>
+                <span class="error-message" id="password-error"></span>
+              </div>
+
+              <div class="login-options">
+                <label class="checkbox-option">
+                  <input type="checkbox" name="remember" />
+                  <span class="checkbox-custom"></span>
+                  Lembrar-me
+                </label>
+                <a href="#" class="forgot-password"> Esqueci minha senha </a>
+              </div>
+
+              <button type="submit" class="submit-button login-submit">
+                <i
+                  class="fa-solid fa-arrow-right-to-bracket"
+                  aria-hidden="true"
+                ></i>
+                Entrar na Conta
+              </button>
+
+              <div class="divider">
+                <span>ou entre com</span>
+              </div>
+
+              <div class="social-login">
+                <button type="button" class="social-button google-button">
+                  <i class="fab fa-google" aria-hidden="true"></i>
+                  Google
+                </button>
+                <button type="button" class="social-button facebook-button">
+                  <i class="fab fa-facebook-f" aria-hidden="true"></i>
+                  Facebook
+                </button>
+              </div>
+
+              <div class="register-link">
+                <p>Não tem uma conta?</p>
+                <a
+                  href="../pages/donor-registration.html"
+                  class="register-button"
+                >
+                  Cadastrar como doador
+                </a>
+              </div>
+            </form>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="../javascript/login.js"></script>
+  </body>
+</html>
