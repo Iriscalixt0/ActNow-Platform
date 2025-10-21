@@ -65,10 +65,8 @@ document.addEventListener('DOMContentLoaded', function() {
     if (logoutButton) {
         logoutButton.addEventListener('click', function(e) {
             e.preventDefault();
-            if (confirm('Deseja sair do painel?')) {
-                alert('Redirecionando para página inicial...');
-                window.location.href = this.getAttribute('href');
-            }
+            // Remove a confirmação e redireciona diretamente
+            window.location.href = "../pages/home.html";
         });
     }
 
