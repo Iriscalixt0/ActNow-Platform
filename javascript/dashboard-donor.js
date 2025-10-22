@@ -33,7 +33,8 @@ document.addEventListener("DOMContentLoaded", function () {
 
   causeButtons.forEach((button) => {
     button.addEventListener("click", function () {
-      const causeName = this.closest(".cause-card").querySelector("h3").textContent;
+      const causeName =
+        this.closest(".cause-card").querySelector("h3").textContent;
       alert(`Apoiando causa: ${causeName} - Em demonstração`);
       showLoading(this);
     });

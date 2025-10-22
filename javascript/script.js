@@ -20,7 +20,8 @@ document.addEventListener("DOMContentLoaded", function () {
         {
           text: "Cadastrar como ONG",
           url: "../pages/ong-registration.html",
-          description: "Sou representante de uma organização sem fins lucrativos",
+          description:
+            "Sou representante de uma organização sem fins lucrativos",
         },
       ],
     },
@@ -125,12 +126,14 @@ document.addEventListener("DOMContentLoaded", function () {
   const alertConfig = {
     doador: {
       title: "Cadastro de Doador Realizado!",
-      message: "Seu cadastro como doador foi realizado com sucesso! Agora você pode explorar causas e fazer a diferença.",
+      message:
+        "Seu cadastro como doador foi realizado com sucesso! Agora você pode explorar causas e fazer a diferença.",
       loginUrl: "../pages/login-donor.html",
     },
     ong: {
       title: "Cadastro de ONG Realizado!",
-      message: "Sua organização foi cadastrada com sucesso! Em até 48h úteis nossa equipe entrará em contato para validar as informações.",
+      message:
+        "Sua organização foi cadastrada com sucesso! Em até 48h úteis nossa equipe entrará em contato para validar as informações.",
       loginUrl: "../pages/login-ong.html",
     },
   };
